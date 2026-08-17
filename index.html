@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="轻松掌握 Dart：7 天入门路线、核心语法、实战小项目与 Flutter 学习建议。" />
+  <title>轻松学 Dart｜7 天入门路线</title>
+  <style>
+    :root{--bg:#f5f7fb;--card:#fff;--text:#172033;--muted:#667085;--line:#e6eaf0;--accent:#18a8c8;--accent2:#6657ff;--code:#111827;--radius:18px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--text);background:radial-gradient(circle at top right,rgba(102,87,255,.10),transparent 28rem),radial-gradient(circle at top left,rgba(24,168,200,.11),transparent 30rem),var(--bg);line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1040px,calc(100% - 32px));margin:auto}header{padding:68px 0 34px}.hero{background:linear-gradient(135deg,#0f172a,#1e293b 56%,#173b4b);color:#fff;padding:48px;border-radius:28px;box-shadow:0 24px 70px rgba(15,23,42,.18)}.badge{display:inline-flex;padding:6px 12px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:13px;color:#d7f7ff;background:rgba(255,255,255,.06)}h1{font-size:clamp(38px,7vw,70px);line-height:1.04;margin:18px 0 14px;letter-spacing:-.03em}.lead{font-size:18px;color:#cbd5e1;max-width:760px}.formula{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}.pill{padding:9px 14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);border-radius:999px;font-weight:700}nav{position:sticky;top:10px;z-index:5;margin:18px 0 30px;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border:1px solid rgba(230,234,240,.9);border-radius:16px;padding:10px;display:flex;gap:6px;overflow:auto;box-shadow:0 8px 24px rgba(15,23,42,.06)}nav a{white-space:nowrap;padding:8px 12px;border-radius:10px;color:#475467;font-size:14px}nav a:hover{background:#eef2f7;color:#111827}section{margin:28px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 10px 28px rgba(15,23,42,.045)}h2{font-size:28px;margin:0 0 10px;letter-spacing:-.02em}h3{font-size:20px;margin:22px 0 8px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.mini{padding:22px}.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e9f9fc;color:#087f97;font-weight:800;margin-bottom:10px}pre{overflow:auto;background:var(--code);color:#e5e7eb;padding:18px;border-radius:14px;font-size:14px;line-height:1.55}code{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}.callout{border-left:4px solid var(--accent);background:#f0fbfd;padding:14px 16px;border-radius:0 12px 12px 0;margin:16px 0}.days{display:grid;gap:10px;margin-top:16px}.day{display:grid;grid-template-columns:78px 1fr 1fr;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:12px}.day strong{color:#344054}.project-step{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}.project-step:last-child{border-bottom:0}.dot{width:10px;height:10px;border-radius:50%;background:var(--accent2);flex:0 0 auto}footer{padding:30px 0 64px;color:#7a8597;text-align:center}@media(max-width:720px){header{padding-top:28px}.hero{padding:30px 22px;border-radius:22px}.grid{grid-template-columns:1fr}.card{padding:22px}.day{grid-template-columns:62px 1fr}.day span:last-child{grid-column:2}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="hero"><span class="badge">Dart 学习路线 · 零基础友好</span><h1>轻松学 Dart</h1><p class="lead">不要试图一次“学完 Dart”。最轻松的方式是：学一个概念，立刻写 10 行代码，再通过小项目把知识串起来。</p><div class="formula"><span class="pill">20% 语法</span><span class="pill">60% 小项目</span><span class="pill">20% 查漏补缺</span></div></div></header>
+<nav><a href="#core">核心语法</a><a href="#collections">集合操作</a><a href="#hard">5 个重点</a><a href="#week">7 天计划</a><a href="#project">小项目</a><a href="#flutter">Flutter 路线</a></nav>
+<main>
+<section id="core" class="card"><h2>第一步：只掌握最核心的 20%</h2><p class="muted">一开始先忽略高级特性，先让自己能读懂和写出普通 Dart 代码。</p><div class="grid"><div class="card mini"><span class="num">1</span><h3>变量和类型</h3><pre><code>String name = 'Tom';
+int age = 20;
+double score = 95.5;
+bool isStudent = true;</code></pre></div><div class="card mini"><span class="num">2</span><h3>var / final / const</h3><pre><code>var name = 'Tom';
+final now = DateTime.now();
+const pi = 3.14159;</code></pre></div><div class="card mini"><span class="num">3</span><h3>函数</h3><pre><code>int add(int a, int b) {
+  return a + b;
+}
+
+int add2(int a, int b) =&gt; a + b;</code></pre></div><div class="card mini"><span class="num">4</span><h3>类和对象</h3><pre><code>class User {
+  final String name;
+  int age;
+
+  User(this.name, this.age);
+}</code></pre></div></div><div class="callout"><strong>学习原则：</strong>每天必须让代码真正运行并产生结果。只看教程、不写代码，进步会非常慢。</div></section>
+<section id="collections" class="card"><h2>第二步：练熟 List / Map / map / where</h2><p>如果未来写 Flutter，这部分的收益非常高。</p><pre><code>final numbers = [1, 2, 3, 4, 5];
+
+final result = numbers
+    .where((n) =&gt; n % 2 == 0)
+    .map((n) =&gt; n * 10)
+    .toList();
+
+print(result); // [20, 40]</code></pre><p>把它读成人话：</p><div class="callout">numbers → 找出偶数 → 每个乘 10 → 转成 List。</div><p>逐渐熟悉这些方法：<code>map</code>、<code>where</code>、<code>firstWhere</code>、<code>any</code>、<code>every</code>、<code>fold</code>。</p></section>
+<section id="hard" class="card"><h2>第三步：集中攻克 5 个关键点</h2><div class="grid"><div class="card mini"><h3>1. Null Safety</h3><pre><code>String? username;
+final name = username ?? '游客';</code></pre><p class="muted">重点理解：<code>?</code>、<code>?.</code>、<code>??</code>、<code>!</code>。</p></div><div class="card mini"><h3>2. 命名参数</h3><pre><code>void createUser({
+  required String name,
+  int age = 18,
+}) {}</code></pre></div><div class="card mini"><h3>3. 构造函数</h3><pre><code>class User {
+  final String name;
+  final int age;
+
+  User({
+    required this.name,
+    required this.age,
+  });
+}</code></pre></div><div class="card mini"><h3>4. async / await</h3><pre><code>Future&lt;String&gt; loadUser() async {
+  await Future.delayed(
+    const Duration(seconds: 1),
+  );
+  return 'Tom';
+}</code></pre></div></div><h3>5. 泛型</h3><pre><code>List&lt;String&gt;
+Map&lt;String, dynamic&gt;
+Future&lt;User&gt;</code></pre><p class="muted">先把它理解成“里面装什么类型”，等实际代码见多了，再学复杂泛型。</p></section>
+<section id="week" class="card"><h2>7 天入门计划</h2><p class="muted">每天 30～60 分钟即可。</p><div class="days"><div class="day"><strong>Day 1</strong><span>变量、类型、if</span><span>练习：猜数字</span></div><div class="day"><strong>Day 2</strong><span>List、Map、循环</span><span>练习：成绩统计</span></div><div class="day"><strong>Day 3</strong><span>函数</span><span>练习：小计算器</span></div><div class="day"><strong>Day 4</strong><span>class</span><span>练习：User / Product</span></div><div class="day"><strong>Day 5</strong><span>Null Safety</span><span>练习：用户资料处理</span></div><div class="day"><strong>Day 6</strong><span>map / where</span><span>练习：商品筛选</span></div><div class="day"><strong>Day 7</strong><span>Future / async</span><span>练习：模拟网络请求</span></div></div></section>
+<section id="project" class="card"><h2>第一个小项目：商品系统</h2><pre><code>class Product {
+  final String name;
+  final double price;
+
+  Product({
+    required this.name,
+    required this.price,
+  });
+}
+
+void main() {
+  final products = [
+    Product(name: 'iPhone', price: 5999),
+    Product(name: 'Keyboard', price: 399),
+    Product(name: 'Mouse', price: 199),
+  ];
+
+  final expensiveProducts = products
+      .where((product) =&gt; product.price &gt; 300)
+      .toList();
+
+  for (final product in expensiveProducts) {
+    print('${product.name}: ¥${product.price}');
+  }
+}</code></pre><h3>逐步升级</h3><div class="project-step"><span class="dot"></span>显示全部商品</div><div class="project-step"><span class="dot"></span>筛选价格大于 300 元的商品</div><div class="project-step"><span class="dot"></span>按价格排序</div><div class="project-step"><span class="dot"></span>计算总价</div><div class="project-step"><span class="dot"></span>加入购物车</div><div class="project-step"><span class="dot"></span>增加折扣</div><div class="project-step"><span class="dot"></span>转换成 JSON</div></section>
+<section id="flutter" class="card"><h2>如果目标是 Flutter</h2><p>不需要等到“完全掌握 Dart”才开始 Flutter。达到大约 30%～40% 的基础熟练度就可以进入 Flutter。</p><div class="callout">Dart 基础 → 变量 / 函数 / List / Map → class → Null Safety → Future / async / await → <strong>开始 Flutter</strong> → 遇到问题再回头补 Dart。</div><h3>暂时可以跳过</h3><p class="muted">mixin、复杂泛型、operator overload、isolate、metadata、复杂 Stream、reflection、复杂 extension、底层 event loop 原理。</p></section>
+</main><footer>轻松学 Dart · 先写代码，再补理论。</footer></div>
+</body>
+</html>
